@@ -15,24 +15,16 @@ I'm a final-year B.Tech CSE (Data Science) student. I like taking a dataset, bre
 
 <img src="assets/skills.svg" alt="What I use">
 
-![Python](https://img.shields.io/badge/Python-9013FE?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-9013FE?style=for-the-badge)
+<table>
+<tr><td align="center" width="25%"><img src="assets/python.svg" width="96" alt=""><br><b>Python</b></td><td align="center" width="25%"><img src="assets/sql.svg" width="96" alt=""><br><b>SQL</b></td><td align="center" width="25%"><img src="assets/tensorflow.svg" width="96" alt=""><br><b>TensorFlow</b></td><td align="center" width="25%"><img src="assets/sklearn.svg" width="96" alt=""><br><b>Scikit-learn</b></td></tr>
+<tr><td align="center" width="25%"><img src="assets/pandas.svg" width="96" alt=""><br><b>Pandas</b></td><td align="center" width="25%"><img src="assets/fastapi.svg" width="96" alt=""><br><b>FastAPI</b></td><td align="center" width="25%"><img src="assets/mongodb.svg" width="96" alt=""><br><b>MongoDB</b></td><td align="center" width="25%"><img src="assets/docker.svg" width="96" alt=""><br><b>Docker</b></td></tr>
+</table>
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-F59020?style=for-the-badge)
-![PyTorch](https://img.shields.io/badge/PyTorch-F59020?style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F59020?style=for-the-badge)
-![XGBoost](https://img.shields.io/badge/XGBoost-F59020?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-F59020?style=for-the-badge)
-
-![Pandas](https://img.shields.io/badge/Pandas-F85C55?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-F85C55?style=for-the-badge)
-![Streamlit](https://img.shields.io/badge/Streamlit-F85C55?style=for-the-badge)
-
-![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge)
-![Flask](https://img.shields.io/badge/Flask-111111?style=for-the-badge)
-![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge)
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Cypheraj12&show_icons=true&hide_rank=true&bg_color=141321&title_color=fe428e&text_color=a9fef7&icon_color=f8d847" alt="GitHub stats"><br>
+<img src="https://streak-stats.demolab.com?user=Cypheraj12&theme=radical" alt="Contribution streak"><br>
+<img src="https://komarev.com/ghpvc/?username=Cypheraj12&label=Profile+views&color=blueviolet" alt="Profile views">
+</p>
 
 <img src="assets/contact.svg" alt="Say hello">
 
