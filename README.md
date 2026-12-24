@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="What happens when raw data shows up? With Anant Joshi, AI/ML engineer and data analyst"></p>
+<p align="center"><img src="assets/banner.svg" width="100%" alt="Less hype. Built, tested, deployed. With Anant Joshi, AI/ML engineer and data analyst"></p>
 
 I'm a final-year B.Tech CSE (Data Science) student. I like taking a dataset, breaking it down, finding what matters, and turning it into something that works.
 
