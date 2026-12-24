@@ -20,7 +20,7 @@ Live demos: [Deepfake detector](https://deepfakedetectionusingdeeplearning-gyrna
 <img src="assets/stack.svg" width="100%" alt="Python, SQL, Scikit-learn, TensorFlow, PyTorch, OpenCV, Pandas, NumPy, Flask, FastAPI, MongoDB, Git, GitHub, Jupyter Notebook, Streamlit, Prometheus, Machine Learning, Data Analysis, Data Visualization, Computer Vision, REST APIs, Feature Engineering">
 
 <p align="center">
-<a href="https://github.com/Cypheraj12?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Cypheraj12&show_icons=true&include_all_commits=true&hide_rank=true&bg_color=FCACCB&title_color=9013FE&text_color=111111&icon_color=F85C55&border_color=111111" alt="GitHub stats"></a><br>
+<a href="https://github.com/Cypheraj12?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=Cypheraj12&show_icons=true&hide_rank=true&bg_color=FCACCB&title_color=9013FE&text_color=111111&icon_color=F85C55&border_color=111111" alt="GitHub stats"></a><br>
 <a href="https://github.com/Cypheraj12#js-contribution-activity"><img src="https://streak-stats.demolab.com?user=Cypheraj12&background=CCFF99&border=111111&stroke=111111&ring=9013FE&fire=F85C55&currStreakNum=111111&sideNums=9013FE&currStreakLabel=9013FE&sideLabels=111111&dates=111111" alt="Contribution streak"></a><br>
 <img src="https://komarev.com/ghpvc/?username=Cypheraj12&label=Profile+views&color=9013FE&style=for-the-badge" alt="Profile views">
 </p>
